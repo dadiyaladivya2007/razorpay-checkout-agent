@@ -1,0 +1,31 @@
+{
+  "run_timestamp": "2026-08-27T06:49:23.107193+00:00",
+  "reference_date": "2026-08-20",
+  "record_count": 250,
+  "total_promised_amount": 637487.25,
+  "total_received_amount": 286078.13,
+  "overall_recovery_rate": 0.4488,
+  "resolved_promise_count": 222,
+  "honor_rate_among_resolved": 0.4685,
+  "status_counts": {
+    "honored": 104,
+    "broken": 84,
+    "partial": 34,
+    "not_due": 28
+  },
+  "action_counts": {
+    "MARK_HONORED": 104,
+    "ESCALATE_TO_HUMAN": 53,
+    "FOLLOW_UP_PARTIAL_PAYMENT": 24,
+    "NO_ACTION_COOLDOWN": 17,
+    "NO_ACTION_DO_NOT_CONTACT": 3,
+    "FOLLOW_UP_BROKEN_PROMISE": 23,
+    "NO_ACTION_NOT_DUE_YET": 24,
+    "SEND_PRE_DUE_REMINDER": 2
+  },
+  "escalated_to_human_count": 53,
+  "compliance_blocked_count": 3,
+  "cooldown_blocked_count": 17,
+  "processing_time_seconds": 0.017,
+  "throughput_records_per_second": 14709.6
+}

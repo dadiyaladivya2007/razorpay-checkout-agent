@@ -1,0 +1,251 @@
+record_id,customer_id,status,action,reason,promised_amount,payment_received_amount,recovered_this_run,timestamp
+ptp_00110,cust_5551,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",850.94,850.94,850.94,2026-08-27T06:49:23.093402+00:00
+ptp_00101,cust_8735,broken,ESCALATE_TO_HUMAN,"Customer has 3 prior broken promises (cap: 2) — no longer offering an automated renegotiation cycle, routing to human collections",4919.62,0.0,0.0,2026-08-27T06:49:23.093555+00:00
+ptp_00200,cust_4633,broken,ESCALATE_TO_HUMAN,"Customer has 3 prior broken promises (cap: 2) — no longer offering an automated renegotiation cycle, routing to human collections",5037.25,0.0,0.0,2026-08-27T06:49:23.093661+00:00
+ptp_00055,cust_2214,broken,ESCALATE_TO_HUMAN,"Customer has 2 prior broken promises (cap: 2) — no longer offering an automated renegotiation cycle, routing to human collections",3428.03,0.0,0.0,2026-08-27T06:49:23.093769+00:00
+ptp_00202,cust_7160,partial,FOLLOW_UP_PARTIAL_PAYMENT,Rs 533.53 of Rs 869.62 promised received — following up for the remainder,869.62,533.53,533.53,2026-08-27T06:49:23.093883+00:00
+ptp_00154,cust_8794,not_due,NO_ACTION_COOLDOWN,Contacted within the last 24h — holding the pre-due reminder,2778.8,0.0,0.0,2026-08-27T06:49:23.093943+00:00
+ptp_00009,cust_1075,broken,NO_ACTION_DO_NOT_CONTACT,"Follow-up warranted, but do_not_contact is set",3642.37,0.0,0.0,2026-08-27T06:49:23.093994+00:00
+ptp_00245,cust_3816,broken,ESCALATE_TO_HUMAN,"Customer has 2 prior broken promises (cap: 2) — no longer offering an automated renegotiation cycle, routing to human collections",6999.15,0.0,0.0,2026-08-27T06:49:23.094043+00:00
+ptp_00117,cust_6911,partial,NO_ACTION_COOLDOWN,"Follow-up warranted, but contacted within the last 24h",894.06,240.59,240.59,2026-08-27T06:49:23.094107+00:00
+ptp_00199,cust_9877,broken,FOLLOW_UP_BROKEN_PROMISE,Promise broken (prior breaks: 1/2) — offering one more automated renegotiation before escalation would be required,331.26,0.0,0.0,2026-08-27T06:49:23.094166+00:00
+ptp_00166,cust_8461,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",531.09,531.09,531.09,2026-08-27T06:49:23.094212+00:00
+ptp_00160,cust_2197,not_due,NO_ACTION_NOT_DUE_YET,Due in 8 day(s) — outside the 3-day reminder window,706.14,0.0,0.0,2026-08-27T06:49:23.094266+00:00
+ptp_00120,cust_4063,not_due,NO_ACTION_NOT_DUE_YET,Due in 2 day(s) — outside the 3-day reminder window,20933.23,0.0,0.0,2026-08-27T06:49:23.094312+00:00
+ptp_00221,cust_9342,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",967.66,967.66,967.66,2026-08-27T06:49:23.094397+00:00
+ptp_00156,cust_8944,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",1010.15,1010.15,1010.15,2026-08-27T06:49:23.094450+00:00
+ptp_00206,cust_4286,partial,FOLLOW_UP_PARTIAL_PAYMENT,Rs 116.27 of Rs 341.22 promised received — following up for the remainder,341.22,116.27,116.27,2026-08-27T06:49:23.094499+00:00
+ptp_00231,cust_3783,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",5935.89,5935.89,5935.89,2026-08-27T06:49:23.094544+00:00
+ptp_00112,cust_2363,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",597.57,597.57,597.57,2026-08-27T06:49:23.094587+00:00
+ptp_00030,cust_3549,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",534.51,534.51,534.51,2026-08-27T06:49:23.094631+00:00
+ptp_00042,cust_5628,broken,ESCALATE_TO_HUMAN,"Customer has 3 prior broken promises (cap: 2) — no longer offering an automated renegotiation cycle, routing to human collections",2366.28,0.0,0.0,2026-08-27T06:49:23.094675+00:00
+ptp_00159,cust_2096,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",2163.43,2163.43,2163.43,2026-08-27T06:49:23.094763+00:00
+ptp_00063,cust_1277,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",2047.27,2047.27,2047.27,2026-08-27T06:49:23.094850+00:00
+ptp_00029,cust_3354,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",1394.75,1394.75,1394.75,2026-08-27T06:49:23.094902+00:00
+ptp_00046,cust_7330,broken,FOLLOW_UP_BROKEN_PROMISE,Promise broken (prior breaks: 1/2) — offering one more automated renegotiation before escalation would be required,2027.71,0.0,0.0,2026-08-27T06:49:23.094950+00:00
+ptp_00168,cust_1619,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",873.96,873.96,873.96,2026-08-27T06:49:23.094995+00:00
+ptp_00144,cust_2756,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",557.47,557.47,557.47,2026-08-27T06:49:23.095069+00:00
+ptp_00230,cust_7802,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",1285.0,1285.0,1285.0,2026-08-27T06:49:23.095126+00:00
+ptp_00014,cust_3450,broken,ESCALATE_TO_HUMAN,"Customer has 2 prior broken promises (cap: 2) — no longer offering an automated renegotiation cycle, routing to human collections",364.1,0.0,0.0,2026-08-27T06:49:23.095175+00:00
+ptp_00210,cust_8243,broken,ESCALATE_TO_HUMAN,"Customer has 3 prior broken promises (cap: 2) — no longer offering an automated renegotiation cycle, routing to human collections",949.07,0.0,0.0,2026-08-27T06:49:23.095221+00:00
+ptp_00170,cust_6635,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",1182.77,1182.77,1182.77,2026-08-27T06:49:23.095267+00:00
+ptp_00201,cust_8820,broken,ESCALATE_TO_HUMAN,"Customer has 2 prior broken promises (cap: 2) — no longer offering an automated renegotiation cycle, routing to human collections",2500.35,0.0,0.0,2026-08-27T06:49:23.095338+00:00
+ptp_00071,cust_1638,partial,FOLLOW_UP_PARTIAL_PAYMENT,"Rs 1,020.12 of Rs 2,730.66 promised received — following up for the remainder",2730.66,1020.12,1020.12,2026-08-27T06:49:23.095399+00:00
+ptp_00038,cust_8256,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",738.73,738.73,738.73,2026-08-27T06:49:23.095447+00:00
+ptp_00108,cust_2619,partial,FOLLOW_UP_PARTIAL_PAYMENT,"Rs 1,346.12 of Rs 2,406.52 promised received — following up for the remainder",2406.52,1346.12,1346.12,2026-08-27T06:49:23.095494+00:00
+ptp_00134,cust_6464,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",485.0,485.0,485.0,2026-08-27T06:49:23.095539+00:00
+ptp_00067,cust_3125,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",446.41,446.41,446.41,2026-08-27T06:49:23.095583+00:00
+ptp_00056,cust_9841,broken,ESCALATE_TO_HUMAN,"Customer has 3 prior broken promises (cap: 2) — no longer offering an automated renegotiation cycle, routing to human collections",471.39,0.0,0.0,2026-08-27T06:49:23.095627+00:00
+ptp_00167,cust_1738,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",1181.49,1181.49,1181.49,2026-08-27T06:49:23.095676+00:00
+ptp_00051,cust_2109,broken,FOLLOW_UP_BROKEN_PROMISE,Promise broken (prior breaks: 1/2) — offering one more automated renegotiation before escalation would be required,1803.05,0.0,0.0,2026-08-27T06:49:23.095761+00:00
+ptp_00072,cust_7008,partial,NO_ACTION_COOLDOWN,"Follow-up warranted, but contacted within the last 24h",10505.25,5064.34,5064.34,2026-08-27T06:49:23.095814+00:00
+ptp_00130,cust_8440,broken,NO_ACTION_COOLDOWN,"Follow-up warranted, but contacted within the last 24h",5366.08,0.0,0.0,2026-08-27T06:49:23.095860+00:00
+ptp_00137,cust_9991,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",1018.09,1018.09,1018.09,2026-08-27T06:49:23.095903+00:00
+ptp_00158,cust_5007,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",11104.13,11104.13,11104.13,2026-08-27T06:49:23.095947+00:00
+ptp_00119,cust_6616,not_due,NO_ACTION_NOT_DUE_YET,Due in 7 day(s) — outside the 3-day reminder window,380.95,0.0,0.0,2026-08-27T06:49:23.095990+00:00
+ptp_00091,cust_5943,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",1405.67,1405.67,1405.67,2026-08-27T06:49:23.096032+00:00
+ptp_00242,cust_5116,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",2886.45,2886.45,2886.45,2026-08-27T06:49:23.096073+00:00
+ptp_00016,cust_2452,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",3576.89,3576.89,3576.89,2026-08-27T06:49:23.096116+00:00
+ptp_00011,cust_5876,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",528.36,528.36,528.36,2026-08-27T06:49:23.096158+00:00
+ptp_00165,cust_8909,broken,FOLLOW_UP_BROKEN_PROMISE,Promise broken (prior breaks: 1/2) — offering one more automated renegotiation before escalation would be required,1432.68,0.0,0.0,2026-08-27T06:49:23.096200+00:00
+ptp_00118,cust_3277,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",725.68,725.68,725.68,2026-08-27T06:49:23.096242+00:00
+ptp_00057,cust_4770,partial,NO_ACTION_DO_NOT_CONTACT,"Follow-up warranted, but do_not_contact is set",692.07,478.55,478.55,2026-08-27T06:49:23.096287+00:00
+ptp_00205,cust_8650,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",8516.72,8516.72,8516.72,2026-08-27T06:49:23.096328+00:00
+ptp_00049,cust_6078,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",770.23,770.23,770.23,2026-08-27T06:49:23.096409+00:00
+ptp_00025,cust_3960,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",578.36,578.36,578.36,2026-08-27T06:49:23.096482+00:00
+ptp_00237,cust_8867,not_due,NO_ACTION_NOT_DUE_YET,Due in 4 day(s) — outside the 3-day reminder window,1788.09,0.0,0.0,2026-08-27T06:49:23.096531+00:00
+ptp_00249,cust_5969,broken,ESCALATE_TO_HUMAN,"Customer has 3 prior broken promises (cap: 2) — no longer offering an automated renegotiation cycle, routing to human collections",2271.31,0.0,0.0,2026-08-27T06:49:23.096577+00:00
+ptp_00194,cust_9660,broken,FOLLOW_UP_BROKEN_PROMISE,Promise broken (prior breaks: 1/2) — offering one more automated renegotiation before escalation would be required,391.47,0.0,0.0,2026-08-27T06:49:23.096623+00:00
+ptp_00003,cust_9315,broken,FOLLOW_UP_BROKEN_PROMISE,Promise broken (prior breaks: 1/2) — offering one more automated renegotiation before escalation would be required,1333.21,0.0,0.0,2026-08-27T06:49:23.096670+00:00
+ptp_00022,cust_2730,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",509.23,509.23,509.23,2026-08-27T06:49:23.096766+00:00
+ptp_00175,cust_7027,broken,ESCALATE_TO_HUMAN,"Customer has 3 prior broken promises (cap: 2) — no longer offering an automated renegotiation cycle, routing to human collections",521.54,0.0,0.0,2026-08-27T06:49:23.096875+00:00
+ptp_00208,cust_7276,broken,FOLLOW_UP_BROKEN_PROMISE,Promise broken (prior breaks: 0/2) — offering one more automated renegotiation before escalation would be required,450.9,0.0,0.0,2026-08-27T06:49:23.096935+00:00
+ptp_00224,cust_5299,broken,ESCALATE_TO_HUMAN,"Customer has 2 prior broken promises (cap: 2) — no longer offering an automated renegotiation cycle, routing to human collections",2703.41,0.0,0.0,2026-08-27T06:49:23.096982+00:00
+ptp_00054,cust_9173,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",613.29,613.29,613.29,2026-08-27T06:49:23.097027+00:00
+ptp_00247,cust_9280,broken,ESCALATE_TO_HUMAN,"Customer has 3 prior broken promises (cap: 2) — no longer offering an automated renegotiation cycle, routing to human collections",483.78,0.0,0.0,2026-08-27T06:49:23.097071+00:00
+ptp_00233,cust_7846,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",4128.62,4128.62,4128.62,2026-08-27T06:49:23.097114+00:00
+ptp_00041,cust_2345,not_due,NO_ACTION_NOT_DUE_YET,Due in 7 day(s) — outside the 3-day reminder window,1029.4,0.0,0.0,2026-08-27T06:49:23.097169+00:00
+ptp_00115,cust_3585,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",3274.36,3274.36,3274.36,2026-08-27T06:49:23.097236+00:00
+ptp_00225,cust_6000,partial,FOLLOW_UP_PARTIAL_PAYMENT,"Rs 2,914.86 of Rs 5,682.93 promised received — following up for the remainder",5682.93,2914.86,2914.86,2026-08-27T06:49:23.097304+00:00
+ptp_00037,cust_9777,broken,ESCALATE_TO_HUMAN,"Customer has 3 prior broken promises (cap: 2) — no longer offering an automated renegotiation cycle, routing to human collections",4441.04,0.0,0.0,2026-08-27T06:49:23.097361+00:00
+ptp_00104,cust_5521,not_due,NO_ACTION_NOT_DUE_YET,Due in 1 day(s) — outside the 3-day reminder window,5212.21,0.0,0.0,2026-08-27T06:49:23.097409+00:00
+ptp_00066,cust_4244,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",3631.52,3631.52,3631.52,2026-08-27T06:49:23.097452+00:00
+ptp_00023,cust_3466,broken,ESCALATE_TO_HUMAN,"Customer has 2 prior broken promises (cap: 2) — no longer offering an automated renegotiation cycle, routing to human collections",5239.29,0.0,0.0,2026-08-27T06:49:23.097494+00:00
+ptp_00171,cust_2519,broken,ESCALATE_TO_HUMAN,"Customer has 2 prior broken promises (cap: 2) — no longer offering an automated renegotiation cycle, routing to human collections",307.32,0.0,0.0,2026-08-27T06:49:23.097534+00:00
+ptp_00123,cust_3008,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",393.23,393.23,393.23,2026-08-27T06:49:23.097573+00:00
+ptp_00061,cust_2622,broken,ESCALATE_TO_HUMAN,"Customer has 3 prior broken promises (cap: 2) — no longer offering an automated renegotiation cycle, routing to human collections",1530.07,0.0,0.0,2026-08-27T06:49:23.097612+00:00
+ptp_00228,cust_2433,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",842.99,842.99,842.99,2026-08-27T06:49:23.097651+00:00
+ptp_00126,cust_3213,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",5285.42,5285.42,5285.42,2026-08-27T06:49:23.097729+00:00
+ptp_00006,cust_4284,not_due,NO_ACTION_NOT_DUE_YET,Due in 1 day(s) — outside the 3-day reminder window,1370.89,0.0,0.0,2026-08-27T06:49:23.097832+00:00
+ptp_00216,cust_6667,broken,FOLLOW_UP_BROKEN_PROMISE,Promise broken (prior breaks: 0/2) — offering one more automated renegotiation before escalation would be required,1990.16,0.0,0.0,2026-08-27T06:49:23.097890+00:00
+ptp_00107,cust_5977,partial,FOLLOW_UP_PARTIAL_PAYMENT,Rs 465.09 of Rs 915.01 promised received — following up for the remainder,915.01,465.09,465.09,2026-08-27T06:49:23.097956+00:00
+ptp_00068,cust_9996,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",4575.49,4575.49,4575.49,2026-08-27T06:49:23.098021+00:00
+ptp_00116,cust_5951,broken,ESCALATE_TO_HUMAN,"Customer has 2 prior broken promises (cap: 2) — no longer offering an automated renegotiation cycle, routing to human collections",8831.06,0.0,0.0,2026-08-27T06:49:23.098069+00:00
+ptp_00169,cust_5020,partial,NO_ACTION_DO_NOT_CONTACT,"Follow-up warranted, but do_not_contact is set",4451.43,1687.51,1687.51,2026-08-27T06:49:23.098111+00:00
+ptp_00040,cust_2692,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",327.07,327.07,327.07,2026-08-27T06:49:23.098153+00:00
+ptp_00142,cust_6259,broken,FOLLOW_UP_BROKEN_PROMISE,Promise broken (prior breaks: 0/2) — offering one more automated renegotiation before escalation would be required,2711.72,0.0,0.0,2026-08-27T06:49:23.098194+00:00
+ptp_00217,cust_1368,partial,FOLLOW_UP_PARTIAL_PAYMENT,"Rs 803.27 of Rs 1,983.51 promised received — following up for the remainder",1983.51,803.27,803.27,2026-08-27T06:49:23.098236+00:00
+ptp_00087,cust_6309,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",362.5,362.5,362.5,2026-08-27T06:49:23.098280+00:00
+ptp_00020,cust_2117,broken,FOLLOW_UP_BROKEN_PROMISE,Promise broken (prior breaks: 0/2) — offering one more automated renegotiation before escalation would be required,5391.64,0.0,0.0,2026-08-27T06:49:23.098323+00:00
+ptp_00081,cust_4260,not_due,NO_ACTION_NOT_DUE_YET,Due in 8 day(s) — outside the 3-day reminder window,362.34,0.0,0.0,2026-08-27T06:49:23.098364+00:00
+ptp_00096,cust_9356,broken,ESCALATE_TO_HUMAN,"Customer has 2 prior broken promises (cap: 2) — no longer offering an automated renegotiation cycle, routing to human collections",1834.95,0.0,0.0,2026-08-27T06:49:23.098405+00:00
+ptp_00001,cust_8523,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",446.5,446.5,446.5,2026-08-27T06:49:23.098446+00:00
+ptp_00039,cust_4998,broken,ESCALATE_TO_HUMAN,"Customer has 2 prior broken promises (cap: 2) — no longer offering an automated renegotiation cycle, routing to human collections",311.27,0.0,0.0,2026-08-27T06:49:23.098530+00:00
+ptp_00191,cust_9642,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",3719.03,3719.03,3719.03,2026-08-27T06:49:23.098590+00:00
+ptp_00002,cust_2978,not_due,NO_ACTION_NOT_DUE_YET,Due in 5 day(s) — outside the 3-day reminder window,7762.11,0.0,0.0,2026-08-27T06:49:23.098636+00:00
+ptp_00155,cust_2052,broken,ESCALATE_TO_HUMAN,"Customer has 3 prior broken promises (cap: 2) — no longer offering an automated renegotiation cycle, routing to human collections",774.96,0.0,0.0,2026-08-27T06:49:23.098698+00:00
+ptp_00090,cust_8571,partial,NO_ACTION_COOLDOWN,"Follow-up warranted, but contacted within the last 24h",4576.69,1325.48,1325.48,2026-08-27T06:49:23.098763+00:00
+ptp_00128,cust_8997,not_due,NO_ACTION_NOT_DUE_YET,Due in 2 day(s) — outside the 3-day reminder window,1690.14,0.0,0.0,2026-08-27T06:49:23.098815+00:00
+ptp_00035,cust_1976,broken,ESCALATE_TO_HUMAN,"Customer has 3 prior broken promises (cap: 2) — no longer offering an automated renegotiation cycle, routing to human collections",13771.2,0.0,0.0,2026-08-27T06:49:23.098859+00:00
+ptp_00050,cust_2032,not_due,NO_ACTION_NOT_DUE_YET,Due in 9 day(s) — outside the 3-day reminder window,1809.93,0.0,0.0,2026-08-27T06:49:23.098901+00:00
+ptp_00215,cust_4932,broken,FOLLOW_UP_BROKEN_PROMISE,Promise broken (prior breaks: 0/2) — offering one more automated renegotiation before escalation would be required,772.01,0.0,0.0,2026-08-27T06:49:23.098972+00:00
+ptp_00196,cust_4074,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",394.27,394.27,394.27,2026-08-27T06:49:23.099031+00:00
+ptp_00083,cust_9586,broken,ESCALATE_TO_HUMAN,"Customer has 3 prior broken promises (cap: 2) — no longer offering an automated renegotiation cycle, routing to human collections",1034.73,0.0,0.0,2026-08-27T06:49:23.099112+00:00
+ptp_00239,cust_6171,partial,NO_ACTION_COOLDOWN,"Follow-up warranted, but contacted within the last 24h",4003.02,2143.19,2143.19,2026-08-27T06:49:23.099163+00:00
+ptp_00185,cust_5880,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",10253.84,10253.84,10253.84,2026-08-27T06:49:23.099238+00:00
+ptp_00173,cust_9275,partial,FOLLOW_UP_PARTIAL_PAYMENT,Rs 591.82 of Rs 762.15 promised received — following up for the remainder,762.15,591.82,591.82,2026-08-27T06:49:23.099295+00:00
+ptp_00146,cust_8998,not_due,SEND_PRE_DUE_REMINDER,Due in 3 day(s) — sending a courtesy reminder before the deadline,352.68,0.0,0.0,2026-08-27T06:49:23.099349+00:00
+ptp_00075,cust_5931,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",476.25,476.25,476.25,2026-08-27T06:49:23.099399+00:00
+ptp_00043,cust_1745,not_due,NO_ACTION_NOT_DUE_YET,Due in 3 day(s) — outside the 3-day reminder window,1115.64,0.0,0.0,2026-08-27T06:49:23.099446+00:00
+ptp_00177,cust_4935,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",497.22,497.22,497.22,2026-08-27T06:49:23.099488+00:00
+ptp_00149,cust_5601,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",493.78,493.78,493.78,2026-08-27T06:49:23.099531+00:00
+ptp_00143,cust_2675,broken,ESCALATE_TO_HUMAN,"Customer has 3 prior broken promises (cap: 2) — no longer offering an automated renegotiation cycle, routing to human collections",4057.27,0.0,0.0,2026-08-27T06:49:23.099603+00:00
+ptp_00124,cust_8125,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",1697.57,1697.57,1697.57,2026-08-27T06:49:23.099663+00:00
+ptp_00044,cust_7514,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",723.87,723.87,723.87,2026-08-27T06:49:23.099741+00:00
+ptp_00032,cust_6351,broken,ESCALATE_TO_HUMAN,"Customer has 2 prior broken promises (cap: 2) — no longer offering an automated renegotiation cycle, routing to human collections",418.53,0.0,0.0,2026-08-27T06:49:23.099819+00:00
+ptp_00052,cust_5833,broken,ESCALATE_TO_HUMAN,"Customer has 3 prior broken promises (cap: 2) — no longer offering an automated renegotiation cycle, routing to human collections",3244.04,0.0,0.0,2026-08-27T06:49:23.099873+00:00
+ptp_00133,cust_4861,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",14338.56,14338.56,14338.56,2026-08-27T06:49:23.099918+00:00
+ptp_00223,cust_5490,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",957.53,957.53,957.53,2026-08-27T06:49:23.099962+00:00
+ptp_00182,cust_6581,broken,ESCALATE_TO_HUMAN,"Customer has 2 prior broken promises (cap: 2) — no longer offering an automated renegotiation cycle, routing to human collections",17951.97,0.0,0.0,2026-08-27T06:49:23.100004+00:00
+ptp_00018,cust_4476,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",642.69,642.69,642.69,2026-08-27T06:49:23.100045+00:00
+ptp_00008,cust_6648,broken,ESCALATE_TO_HUMAN,"Customer has 2 prior broken promises (cap: 2) — no longer offering an automated renegotiation cycle, routing to human collections",3796.17,0.0,0.0,2026-08-27T06:49:23.100088+00:00
+ptp_00062,cust_1109,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",1305.96,1305.96,1305.96,2026-08-27T06:49:23.100134+00:00
+ptp_00106,cust_8599,not_due,NO_ACTION_NOT_DUE_YET,Due in 7 day(s) — outside the 3-day reminder window,905.28,0.0,0.0,2026-08-27T06:49:23.100177+00:00
+ptp_00045,cust_8310,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",443.42,443.42,443.42,2026-08-27T06:49:23.100217+00:00
+ptp_00244,cust_1053,broken,NO_ACTION_COOLDOWN,"Follow-up warranted, but contacted within the last 24h",659.81,0.0,0.0,2026-08-27T06:49:23.100260+00:00
+ptp_00017,cust_6128,not_due,NO_ACTION_NOT_DUE_YET,Due in 9 day(s) — outside the 3-day reminder window,556.8,0.0,0.0,2026-08-27T06:49:23.100300+00:00
+ptp_00064,cust_4775,broken,NO_ACTION_COOLDOWN,"Follow-up warranted, but contacted within the last 24h",2605.75,0.0,0.0,2026-08-27T06:49:23.100356+00:00
+ptp_00079,cust_4969,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",10118.32,10118.32,10118.32,2026-08-27T06:49:23.100401+00:00
+ptp_00027,cust_5735,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",1103.89,1103.89,1103.89,2026-08-27T06:49:23.100441+00:00
+ptp_00033,cust_8242,partial,FOLLOW_UP_PARTIAL_PAYMENT,"Rs 380.05 of Rs 1,388.10 promised received — following up for the remainder",1388.1,380.05,380.05,2026-08-27T06:49:23.100486+00:00
+ptp_00212,cust_9007,broken,ESCALATE_TO_HUMAN,"Customer has 3 prior broken promises (cap: 2) — no longer offering an automated renegotiation cycle, routing to human collections",4653.26,0.0,0.0,2026-08-27T06:49:23.100528+00:00
+ptp_00099,cust_1003,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",309.81,309.81,309.81,2026-08-27T06:49:23.100568+00:00
+ptp_00235,cust_3421,partial,FOLLOW_UP_PARTIAL_PAYMENT,"Rs 853.16 of Rs 3,587.92 promised received — following up for the remainder",3587.92,853.16,853.16,2026-08-27T06:49:23.100610+00:00
+ptp_00195,cust_6853,partial,NO_ACTION_COOLDOWN,"Follow-up warranted, but contacted within the last 24h",5046.96,1994.26,1994.26,2026-08-27T06:49:23.100651+00:00
+ptp_00161,cust_4523,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",4936.31,4936.31,4936.31,2026-08-27T06:49:23.100715+00:00
+ptp_00070,cust_3650,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",2312.27,2312.27,2312.27,2026-08-27T06:49:23.100774+00:00
+ptp_00227,cust_1351,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",1674.49,1674.49,1674.49,2026-08-27T06:49:23.100822+00:00
+ptp_00010,cust_8367,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",759.84,759.84,759.84,2026-08-27T06:49:23.100865+00:00
+ptp_00121,cust_1335,not_due,NO_ACTION_NOT_DUE_YET,Due in 1 day(s) — outside the 3-day reminder window,1223.63,0.0,0.0,2026-08-27T06:49:23.100907+00:00
+ptp_00007,cust_2603,broken,FOLLOW_UP_BROKEN_PROMISE,Promise broken (prior breaks: 0/2) — offering one more automated renegotiation before escalation would be required,2857.88,0.0,0.0,2026-08-27T06:49:23.100951+00:00
+ptp_00241,cust_5592,broken,ESCALATE_TO_HUMAN,"Customer has 3 prior broken promises (cap: 2) — no longer offering an automated renegotiation cycle, routing to human collections",759.89,0.0,0.0,2026-08-27T06:49:23.101037+00:00
+ptp_00187,cust_8067,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",777.17,777.17,777.17,2026-08-27T06:49:23.101087+00:00
+ptp_00181,cust_4952,broken,FOLLOW_UP_BROKEN_PROMISE,Promise broken (prior breaks: 1/2) — offering one more automated renegotiation before escalation would be required,3166.93,0.0,0.0,2026-08-27T06:49:23.101155+00:00
+ptp_00113,cust_7264,broken,ESCALATE_TO_HUMAN,"Customer has 2 prior broken promises (cap: 2) — no longer offering an automated renegotiation cycle, routing to human collections",3692.98,0.0,0.0,2026-08-27T06:49:23.101212+00:00
+ptp_00085,cust_1636,broken,FOLLOW_UP_BROKEN_PROMISE,Promise broken (prior breaks: 1/2) — offering one more automated renegotiation before escalation would be required,439.54,0.0,0.0,2026-08-27T06:49:23.101260+00:00
+ptp_00097,cust_6484,broken,NO_ACTION_COOLDOWN,"Follow-up warranted, but contacted within the last 24h",1982.53,0.0,0.0,2026-08-27T06:49:23.101305+00:00
+ptp_00100,cust_8964,partial,FOLLOW_UP_PARTIAL_PAYMENT,"Rs 324.29 of Rs 1,319.40 promised received — following up for the remainder",1319.4,324.29,324.29,2026-08-27T06:49:23.101349+00:00
+ptp_00000,cust_6976,broken,ESCALATE_TO_HUMAN,"Customer has 3 prior broken promises (cap: 2) — no longer offering an automated renegotiation cycle, routing to human collections",2198.22,0.0,0.0,2026-08-27T06:49:23.101392+00:00
+ptp_00214,cust_8236,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",2052.38,2052.38,2052.38,2026-08-27T06:49:23.101433+00:00
+ptp_00060,cust_7835,partial,FOLLOW_UP_PARTIAL_PAYMENT,"Rs 906.23 of Rs 1,579.36 promised received — following up for the remainder",1579.36,906.23,906.23,2026-08-27T06:49:23.101475+00:00
+ptp_00152,cust_9802,broken,FOLLOW_UP_BROKEN_PROMISE,Promise broken (prior breaks: 1/2) — offering one more automated renegotiation before escalation would be required,11312.84,0.0,0.0,2026-08-27T06:49:23.101523+00:00
+ptp_00024,cust_4807,broken,ESCALATE_TO_HUMAN,"Customer has 2 prior broken promises (cap: 2) — no longer offering an automated renegotiation cycle, routing to human collections",3806.17,0.0,0.0,2026-08-27T06:49:23.101592+00:00
+ptp_00034,cust_9965,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",567.25,567.25,567.25,2026-08-27T06:49:23.101647+00:00
+ptp_00153,cust_6473,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",6854.07,6854.07,6854.07,2026-08-27T06:49:23.101715+00:00
+ptp_00204,cust_2849,not_due,NO_ACTION_COOLDOWN,Contacted within the last 24h — holding the pre-due reminder,840.07,0.0,0.0,2026-08-27T06:49:23.101809+00:00
+ptp_00098,cust_8725,partial,FOLLOW_UP_PARTIAL_PAYMENT,"Rs 1,660.73 of Rs 2,229.32 promised received — following up for the remainder",2229.32,1660.73,1660.73,2026-08-27T06:49:23.101895+00:00
+ptp_00103,cust_5554,broken,ESCALATE_TO_HUMAN,"Customer has 2 prior broken promises (cap: 2) — no longer offering an automated renegotiation cycle, routing to human collections",3906.94,0.0,0.0,2026-08-27T06:49:23.101950+00:00
+ptp_00246,cust_8933,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",781.49,781.49,781.49,2026-08-27T06:49:23.101996+00:00
+ptp_00176,cust_6190,broken,ESCALATE_TO_HUMAN,"Customer has 3 prior broken promises (cap: 2) — no longer offering an automated renegotiation cycle, routing to human collections",2044.68,0.0,0.0,2026-08-27T06:49:23.102039+00:00
+ptp_00048,cust_5156,partial,FOLLOW_UP_PARTIAL_PAYMENT,"Rs 813.39 of Rs 1,819.31 promised received — following up for the remainder",1819.31,813.39,813.39,2026-08-27T06:49:23.102084+00:00
+ptp_00082,cust_4744,broken,FOLLOW_UP_BROKEN_PROMISE,Promise broken (prior breaks: 1/2) — offering one more automated renegotiation before escalation would be required,4279.75,0.0,0.0,2026-08-27T06:49:23.102126+00:00
+ptp_00077,cust_4404,broken,FOLLOW_UP_BROKEN_PROMISE,Promise broken (prior breaks: 1/2) — offering one more automated renegotiation before escalation would be required,1180.36,0.0,0.0,2026-08-27T06:49:23.102170+00:00
+ptp_00138,cust_4986,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",594.18,594.18,594.18,2026-08-27T06:49:23.102210+00:00
+ptp_00127,cust_2252,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",1131.39,1131.39,1131.39,2026-08-27T06:49:23.102251+00:00
+ptp_00069,cust_1428,not_due,NO_ACTION_NOT_DUE_YET,Due in 4 day(s) — outside the 3-day reminder window,369.35,0.0,0.0,2026-08-27T06:49:23.102293+00:00
+ptp_00047,cust_8279,partial,FOLLOW_UP_PARTIAL_PAYMENT,Rs 317.01 of Rs 987.35 promised received — following up for the remainder,987.35,317.01,317.01,2026-08-27T06:49:23.102337+00:00
+ptp_00157,cust_1347,broken,NO_ACTION_COOLDOWN,"Follow-up warranted, but contacted within the last 24h",1793.64,0.0,0.0,2026-08-27T06:49:23.102378+00:00
+ptp_00232,cust_5498,partial,FOLLOW_UP_PARTIAL_PAYMENT,"Rs 665.75 of Rs 2,665.24 promised received — following up for the remainder",2665.24,665.75,665.75,2026-08-27T06:49:23.102422+00:00
+ptp_00135,cust_1138,partial,FOLLOW_UP_PARTIAL_PAYMENT,Rs 175.48 of Rs 340.17 promised received — following up for the remainder,340.17,175.48,175.48,2026-08-27T06:49:23.102465+00:00
+ptp_00193,cust_6444,broken,FOLLOW_UP_BROKEN_PROMISE,Promise broken (prior breaks: 1/2) — offering one more automated renegotiation before escalation would be required,520.65,0.0,0.0,2026-08-27T06:49:23.102506+00:00
+ptp_00139,cust_6518,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",1049.9,1049.9,1049.9,2026-08-27T06:49:23.102547+00:00
+ptp_00147,cust_4540,broken,ESCALATE_TO_HUMAN,"Customer has 3 prior broken promises (cap: 2) — no longer offering an automated renegotiation cycle, routing to human collections",13618.6,0.0,0.0,2026-08-27T06:49:23.102589+00:00
+ptp_00164,cust_4804,not_due,NO_ACTION_NOT_DUE_YET,Due in 10 day(s) — outside the 3-day reminder window,354.14,0.0,0.0,2026-08-27T06:49:23.102630+00:00
+ptp_00188,cust_9593,broken,ESCALATE_TO_HUMAN,"Customer has 2 prior broken promises (cap: 2) — no longer offering an automated renegotiation cycle, routing to human collections",7680.59,0.0,0.0,2026-08-27T06:49:23.102670+00:00
+ptp_00093,cust_7313,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",937.47,937.47,937.47,2026-08-27T06:49:23.102744+00:00
+ptp_00036,cust_7645,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",2864.98,2864.98,2864.98,2026-08-27T06:49:23.102804+00:00
+ptp_00218,cust_6242,broken,ESCALATE_TO_HUMAN,"Customer has 2 prior broken promises (cap: 2) — no longer offering an automated renegotiation cycle, routing to human collections",1268.97,0.0,0.0,2026-08-27T06:49:23.102850+00:00
+ptp_00015,cust_3377,broken,FOLLOW_UP_BROKEN_PROMISE,Promise broken (prior breaks: 0/2) — offering one more automated renegotiation before escalation would be required,1620.96,0.0,0.0,2026-08-27T06:49:23.102894+00:00
+ptp_00013,cust_3776,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",4643.01,4643.01,4643.01,2026-08-27T06:49:23.102936+00:00
+ptp_00190,cust_4876,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",1517.71,1517.71,1517.71,2026-08-27T06:49:23.102978+00:00
+ptp_00073,cust_5065,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",1183.22,1183.22,1183.22,2026-08-27T06:49:23.103052+00:00
+ptp_00078,cust_1116,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",530.04,530.04,530.04,2026-08-27T06:49:23.103099+00:00
+ptp_00207,cust_3431,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",3693.97,3693.97,3693.97,2026-08-27T06:49:23.103141+00:00
+ptp_00058,cust_6057,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",759.48,759.48,759.48,2026-08-27T06:49:23.103184+00:00
+ptp_00102,cust_2179,broken,ESCALATE_TO_HUMAN,"Customer has 2 prior broken promises (cap: 2) — no longer offering an automated renegotiation cycle, routing to human collections",1171.45,0.0,0.0,2026-08-27T06:49:23.103226+00:00
+ptp_00074,cust_8103,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",3256.34,3256.34,3256.34,2026-08-27T06:49:23.103268+00:00
+ptp_00222,cust_7752,broken,ESCALATE_TO_HUMAN,"Customer has 2 prior broken promises (cap: 2) — no longer offering an automated renegotiation cycle, routing to human collections",805.89,0.0,0.0,2026-08-27T06:49:23.103309+00:00
+ptp_00136,cust_3521,broken,FOLLOW_UP_BROKEN_PROMISE,Promise broken (prior breaks: 1/2) — offering one more automated renegotiation before escalation would be required,305.23,0.0,0.0,2026-08-27T06:49:23.103351+00:00
+ptp_00111,cust_5339,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",1482.46,1482.46,1482.46,2026-08-27T06:49:23.103393+00:00
+ptp_00095,cust_1054,not_due,NO_ACTION_NOT_DUE_YET,Due in 5 day(s) — outside the 3-day reminder window,2518.35,0.0,0.0,2026-08-27T06:49:23.103434+00:00
+ptp_00021,cust_8209,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",432.12,432.12,432.12,2026-08-27T06:49:23.103474+00:00
+ptp_00240,cust_2932,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",1696.16,1696.16,1696.16,2026-08-27T06:49:23.103517+00:00
+ptp_00031,cust_7908,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",10167.6,10167.6,10167.6,2026-08-27T06:49:23.103556+00:00
+ptp_00094,cust_7343,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",3321.09,3321.09,3321.09,2026-08-27T06:49:23.103596+00:00
+ptp_00238,cust_3233,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",3181.12,3181.12,3181.12,2026-08-27T06:49:23.103633+00:00
+ptp_00174,cust_9269,broken,ESCALATE_TO_HUMAN,"Customer has 2 prior broken promises (cap: 2) — no longer offering an automated renegotiation cycle, routing to human collections",1915.54,0.0,0.0,2026-08-27T06:49:23.103673+00:00
+ptp_00211,cust_1760,not_due,NO_ACTION_NOT_DUE_YET,Due in 4 day(s) — outside the 3-day reminder window,1348.2,0.0,0.0,2026-08-27T06:49:23.103770+00:00
+ptp_00150,cust_6155,partial,FOLLOW_UP_PARTIAL_PAYMENT,Rs 92.97 of Rs 459.40 promised received — following up for the remainder,459.4,92.97,92.97,2026-08-27T06:49:23.103828+00:00
+ptp_00172,cust_5274,broken,ESCALATE_TO_HUMAN,"Customer has 2 prior broken promises (cap: 2) — no longer offering an automated renegotiation cycle, routing to human collections",6005.6,0.0,0.0,2026-08-27T06:49:23.103874+00:00
+ptp_00125,cust_7434,partial,NO_ACTION_COOLDOWN,"Follow-up warranted, but contacted within the last 24h",573.03,359.9,359.9,2026-08-27T06:49:23.103917+00:00
+ptp_00005,cust_3644,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",6293.21,6293.21,6293.21,2026-08-27T06:49:23.103961+00:00
+ptp_00148,cust_2339,broken,ESCALATE_TO_HUMAN,"Customer has 2 prior broken promises (cap: 2) — no longer offering an automated renegotiation cycle, routing to human collections",6509.58,0.0,0.0,2026-08-27T06:49:23.104005+00:00
+ptp_00197,cust_1661,partial,NO_ACTION_COOLDOWN,"Follow-up warranted, but contacted within the last 24h",637.51,326.84,326.84,2026-08-27T06:49:23.104048+00:00
+ptp_00132,cust_1737,not_due,NO_ACTION_NOT_DUE_YET,Due in 5 day(s) — outside the 3-day reminder window,1776.03,0.0,0.0,2026-08-27T06:49:23.104092+00:00
+ptp_00234,cust_3521,broken,ESCALATE_TO_HUMAN,"Customer has 2 prior broken promises (cap: 2) — no longer offering an automated renegotiation cycle, routing to human collections",1368.65,0.0,0.0,2026-08-27T06:49:23.104134+00:00
+ptp_00114,cust_1809,not_due,NO_ACTION_NOT_DUE_YET,Due in 4 day(s) — outside the 3-day reminder window,729.85,0.0,0.0,2026-08-27T06:49:23.104181+00:00
+ptp_00012,cust_2645,broken,ESCALATE_TO_HUMAN,"Customer has 2 prior broken promises (cap: 2) — no longer offering an automated renegotiation cycle, routing to human collections",390.37,0.0,0.0,2026-08-27T06:49:23.104245+00:00
+ptp_00076,cust_6909,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",409.3,409.3,409.3,2026-08-27T06:49:23.104330+00:00
+ptp_00129,cust_4753,broken,ESCALATE_TO_HUMAN,"Customer has 3 prior broken promises (cap: 2) — no longer offering an automated renegotiation cycle, routing to human collections",1008.12,0.0,0.0,2026-08-27T06:49:23.104407+00:00
+ptp_00059,cust_8634,broken,FOLLOW_UP_BROKEN_PROMISE,Promise broken (prior breaks: 0/2) — offering one more automated renegotiation before escalation would be required,1852.52,0.0,0.0,2026-08-27T06:49:23.104467+00:00
+ptp_00004,cust_8826,not_due,SEND_PRE_DUE_REMINDER,Due in 2 day(s) — sending a courtesy reminder before the deadline,988.68,0.0,0.0,2026-08-27T06:49:23.104515+00:00
+ptp_00186,cust_5940,partial,FOLLOW_UP_PARTIAL_PAYMENT,"Rs 1,910.12 of Rs 2,520.05 promised received — following up for the remainder",2520.05,1910.12,1910.12,2026-08-27T06:49:23.104562+00:00
+ptp_00162,cust_7782,not_due,NO_ACTION_NOT_DUE_YET,Due in 10 day(s) — outside the 3-day reminder window,519.09,0.0,0.0,2026-08-27T06:49:23.104607+00:00
+ptp_00219,cust_6209,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",772.11,772.11,772.11,2026-08-27T06:49:23.104649+00:00
+ptp_00229,cust_2085,broken,ESCALATE_TO_HUMAN,"Customer has 2 prior broken promises (cap: 2) — no longer offering an automated renegotiation cycle, routing to human collections",1519.92,0.0,0.0,2026-08-27T06:49:23.104715+00:00
+ptp_00141,cust_4449,partial,FOLLOW_UP_PARTIAL_PAYMENT,Rs 213.49 of Rs 583.08 promised received — following up for the remainder,583.08,213.49,213.49,2026-08-27T06:49:23.104778+00:00
+ptp_00019,cust_1825,broken,ESCALATE_TO_HUMAN,"Customer has 3 prior broken promises (cap: 2) — no longer offering an automated renegotiation cycle, routing to human collections",2003.52,0.0,0.0,2026-08-27T06:49:23.104964+00:00
+ptp_00053,cust_4740,broken,ESCALATE_TO_HUMAN,"Customer has 2 prior broken promises (cap: 2) — no longer offering an automated renegotiation cycle, routing to human collections",550.35,0.0,0.0,2026-08-27T06:49:23.105013+00:00
+ptp_00028,cust_5122,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",2193.69,2193.69,2193.69,2026-08-27T06:49:23.105057+00:00
+ptp_00209,cust_1559,partial,FOLLOW_UP_PARTIAL_PAYMENT,Rs 336.17 of Rs 831.66 promised received — following up for the remainder,831.66,336.17,336.17,2026-08-27T06:49:23.105102+00:00
+ptp_00122,cust_4617,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",8521.6,8521.6,8521.6,2026-08-27T06:49:23.105145+00:00
+ptp_00145,cust_8581,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",3279.38,3279.38,3279.38,2026-08-27T06:49:23.105221+00:00
+ptp_00183,cust_8501,broken,ESCALATE_TO_HUMAN,"Customer has 2 prior broken promises (cap: 2) — no longer offering an automated renegotiation cycle, routing to human collections",1770.47,0.0,0.0,2026-08-27T06:49:23.105270+00:00
+ptp_00180,cust_4476,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",1476.75,1476.75,1476.75,2026-08-27T06:49:23.105314+00:00
+ptp_00092,cust_6365,broken,ESCALATE_TO_HUMAN,"Customer has 2 prior broken promises (cap: 2) — no longer offering an automated renegotiation cycle, routing to human collections",1147.65,0.0,0.0,2026-08-27T06:49:23.105357+00:00
+ptp_00203,cust_1652,broken,FOLLOW_UP_BROKEN_PROMISE,Promise broken (prior breaks: 1/2) — offering one more automated renegotiation before escalation would be required,633.95,0.0,0.0,2026-08-27T06:49:23.105401+00:00
+ptp_00088,cust_7245,not_due,NO_ACTION_NOT_DUE_YET,Due in 4 day(s) — outside the 3-day reminder window,641.45,0.0,0.0,2026-08-27T06:49:23.105443+00:00
+ptp_00220,cust_6527,broken,ESCALATE_TO_HUMAN,"Customer has 2 prior broken promises (cap: 2) — no longer offering an automated renegotiation cycle, routing to human collections",4607.93,0.0,0.0,2026-08-27T06:49:23.105507+00:00
+ptp_00179,cust_2627,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",966.57,966.57,966.57,2026-08-27T06:49:23.105562+00:00
+ptp_00105,cust_7964,partial,FOLLOW_UP_PARTIAL_PAYMENT,"Rs 5,740.09 of Rs 11,031.19 promised received — following up for the remainder",11031.19,5740.09,5740.09,2026-08-27T06:49:23.105609+00:00
+ptp_00189,cust_4257,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",5309.77,5309.77,5309.77,2026-08-27T06:49:23.105652+00:00
+ptp_00086,cust_6377,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",2044.04,2044.04,2044.04,2026-08-27T06:49:23.105715+00:00
+ptp_00084,cust_7826,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",531.54,531.54,531.54,2026-08-27T06:49:23.105774+00:00
+ptp_00198,cust_7900,not_due,NO_ACTION_NOT_DUE_YET,Due in 4 day(s) — outside the 3-day reminder window,454.94,0.0,0.0,2026-08-27T06:49:23.105867+00:00
+ptp_00178,cust_5282,broken,NO_ACTION_COOLDOWN,"Follow-up warranted, but contacted within the last 24h",2964.87,0.0,0.0,2026-08-27T06:49:23.105916+00:00
+ptp_00248,cust_3146,partial,FOLLOW_UP_PARTIAL_PAYMENT,"Rs 615.80 of Rs 1,793.90 promised received — following up for the remainder",1793.9,615.8,615.8,2026-08-27T06:49:23.105964+00:00
+ptp_00131,cust_4922,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",512.32,512.32,512.32,2026-08-27T06:49:23.106007+00:00
+ptp_00184,cust_3085,broken,ESCALATE_TO_HUMAN,"Customer has 3 prior broken promises (cap: 2) — no longer offering an automated renegotiation cycle, routing to human collections",470.27,0.0,0.0,2026-08-27T06:49:23.106052+00:00
+ptp_00236,cust_7237,broken,FOLLOW_UP_BROKEN_PROMISE,Promise broken (prior breaks: 1/2) — offering one more automated renegotiation before escalation would be required,2863.91,0.0,0.0,2026-08-27T06:49:23.106096+00:00
+ptp_00109,cust_9236,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",1967.47,1967.47,1967.47,2026-08-27T06:49:23.106139+00:00
+ptp_00026,cust_6279,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",1745.95,1745.95,1745.95,2026-08-27T06:49:23.106181+00:00
+ptp_00213,cust_5889,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",798.7,798.7,798.7,2026-08-27T06:49:23.106224+00:00
+ptp_00151,cust_6881,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",736.14,736.14,736.14,2026-08-27T06:49:23.106266+00:00
+ptp_00089,cust_2628,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",3054.92,3054.92,3054.92,2026-08-27T06:49:23.106308+00:00
+ptp_00243,cust_2216,partial,FOLLOW_UP_PARTIAL_PAYMENT,"Rs 4,986.32 of Rs 6,580.35 promised received — following up for the remainder",6580.35,4986.32,4986.32,2026-08-27T06:49:23.106353+00:00
+ptp_00065,cust_8683,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",373.36,373.36,373.36,2026-08-27T06:49:23.106394+00:00
+ptp_00080,cust_3478,broken,NO_ACTION_COOLDOWN,"Follow-up warranted, but contacted within the last 24h",454.48,0.0,0.0,2026-08-27T06:49:23.106436+00:00
+ptp_00226,cust_5202,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",1885.23,1885.23,1885.23,2026-08-27T06:49:23.106479+00:00
+ptp_00140,cust_4072,partial,NO_ACTION_COOLDOWN,"Follow-up warranted, but contacted within the last 24h",2261.5,1330.06,1330.06,2026-08-27T06:49:23.106537+00:00
+ptp_00163,cust_6536,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",10546.64,10546.64,10546.64,2026-08-27T06:49:23.106594+00:00
+ptp_00192,cust_8677,honored,MARK_HONORED,"Full promised amount received — promise kept, record closed",1008.18,1008.18,1008.18,2026-08-27T06:49:23.106636+00:00
